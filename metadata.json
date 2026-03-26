@@ -1,0 +1,5 @@
+{
+  "name": "Smart Budget Tracker",
+  "description": "A modern budget tracking app with SMS parsing and A* search optimization for savings goals.",
+  "requestFramePermissions": []
+}
